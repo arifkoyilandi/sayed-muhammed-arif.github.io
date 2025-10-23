@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sayed Muhammed Arif — Portfolio</title>
+  <meta name="description" content="Senior Data Engineer | AI‑Driven Reporting & Data Automation | Oracle PL/SQL | Informatica">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1:#0b1225; --bg2:#0f172a; --bg3:#0b1225;
+      --card: rgba(255,255,255,0.03);
+      --text:#e5e7eb; --muted:#9aa7bd;
+      --accent:#3b82f6; --accent2:#60a5fa; --stroke: rgba(148,163,184,0.15);
+    }
+    *{ box-sizing: border-box }
+    html,body{ margin:0; padding:0; background: linear-gradient(180deg,var(--bg1),var(--bg2) 50%,var(--bg3)); color:var(--text);
+               font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial; }
+    a{ color: var(--accent2); text-decoration: none }
+    a:hover{ color:#fff }
+    .container{ max-width: 1100px; margin: 0 auto; padding: 20px }
+    header.hero{ padding: 64px 0 32px; text-align:center }
+    .brand{ font-family: Poppins, Inter; font-size: clamp(30px,4.5vw,44px); font-weight:700; margin: 0 0 6px }
+    .role{ font-family: Poppins; color: #cfe2ff; font-weight:600; margin: 0 0 10px }
+    .sub{ color: var(--muted); margin: 0 0 18px }
+    .actions{ display:flex; gap: 12px; justify-content:center; flex-wrap:wrap; margin-top: 14px }
+    .btn{ background: var(--accent); border:1px solid #1e40af; color:#fff; padding: 10px 16px; border-radius: 10px; font-weight:600 }
+    .btn.alt{ background: transparent; border:1px solid var(--stroke) }
+    nav.sticky{ position: sticky; top:0; z-index:5; background: rgba(15,23,42,0.75); backdrop-filter: blur(8px); border-bottom:1px solid var(--stroke)}
+    nav.sticky .navin{ max-width:1100px; margin:0 auto; padding:10px 20px; display:flex; gap:14px; flex-wrap:wrap; justify-content:center }
+    nav.sticky a{ color:#cbd5e1; font-weight:500; }
+    section{ padding: 36px 0 }
+    h2{ font-family: Poppins; font-size: clamp(22px,3vw,28px); margin: 0 0 16px }
+    .grid{ display: grid; gap: 18px }
+    @media(min-width: 900px){ .cols-2{ grid-template-columns: 1.2fr 1fr } }
+    .card{ background: var(--card); border:1px solid var(--stroke); border-radius: 14px; padding: 18px }
+    .muted{ color:var(--muted) }
+    .heroimg{ width: 100%; max-width: 860px; margin: 16px auto; display:block; border-radius: 12px; border:1px solid var(--stroke) }
+    .chips{ display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:8px }
+    .chip{ background: #0b1225; border:1px solid #243042; border-radius: 999px; padding:6px 10px; font-size: 14px; color:#cbd5e1 }
+    .featuregrid{ display:grid; gap:12px }
+    @media(min-width: 720px){ .featuregrid{ grid-template-columns: repeat(2,1fr) } }
+    .kpis{ display:grid; grid-template-columns: repeat(3,1fr); gap: 12px }
+    @media(max-width: 720px){ .kpis{ grid-template-columns: 1fr 1fr } }
+    .kpi{ text-align:center; background: #0b1225; border:1px solid #263244; border-radius:12px; padding:14px }
+    .kpi .num{ font-family: Poppins; font-weight:700; font-size: 28px }
+    .skillcloud{ display:flex; gap:10px; flex-wrap:wrap }
+    .pill{ background:#0b1225; border:1px solid #243042; border-radius:999px; padding:6px 10px; font-size:14px }
+    footer.foot{ text-align:center; color:var(--muted); padding:30px 0 60px }
+    /* animations */
+    .reveal{ opacity: 0; transform: translateY(12px); animation: rise 0.7s ease forwards; }
+    .reveal.delay1{ animation-delay: .1s } .reveal.delay2{ animation-delay: .2s }
+    .reveal.delay3{ animation-delay: .3s } .reveal.delay4{ animation-delay: .4s }
+    @keyframes rise { to { opacity:1; transform: none } }
+  </style>
+</head>
+<body>
+  <nav class="sticky">
+    <div class="navin">
+      <a href="#about">About</a>
+      <a href="#project">Innovation Project</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="hero">
+      <h1 class="brand reveal">Sayed Muhammed Arif</h1>
+      <div class="role reveal delay1">Senior Data Engineer • AI‑Driven Reporting & Data Automation</div>
+      <p class="sub reveal delay2">Oracle PL/SQL • Informatica • Python • Superset • Power BI • Data Warehousing</p>
+      <div class="actions reveal delay3">
+        <a class="btn" href="#project">View Project</a>
+        <a class="btn alt" href="#resume">Download Resume</a>
+        <a class="btn alt" href="https://www.linkedin.com/in/sayed-muhammed-arif" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn alt" href="mailto:arifkoyilandi@gmail.com">Contact</a>
+      </div>
+    </header>
+
+    <section id="about" class="grid cols-2">
+      <div class="card reveal">
+        <h2>About</h2>
+        <p>I’m a Senior Data Engineer with 15+ years of experience in data engineering, ETL development, and business intelligence. I design scalable data pipelines and deliver enterprise dashboards using Power BI, Superset, and Tableau. Recently, I developed an <strong>AI‑Driven Report Automation Tool</strong> using Python and Windsurf that connects dynamically to Oracle databases, automates SQL generation, and delivers intelligent report creation — enhancing speed, reusability, and data accessibility.</p>
+        <p class="muted">Dubai, UAE · Immigration · Finance · Healthcare</p>
+      </div>
+      <div class="card reveal delay1">
+        <h2>Snapshot</h2>
+        <div class="kpis">
+          <div class="kpi"><div class="num">50+</div><div>ETL Workflows</div></div>
+          <div class="kpi"><div class="num">40%</div><div>Faster Queries</div></div>
+          <div class="kpi"><div class="num">Low</div><div>Production Issues</div></div>
+        </div>
+        <p class="muted" style="margin-top:8px">Ensured minimal production issues through proactive monitoring & quick resolution.</p>
+      </div>
+    </section>
+
+    <section id="project">
+      <h2 class="reveal">Innovation Project — AI‑Driven Report Automation Tool</h2>
+      <div class="card reveal delay1">
+        <p><strong>What it is:</strong> A desktop/web‑ready tool (Python + Windsurf) that enables both technical and non‑technical users to generate reports from Oracle databases using reusable queries, role‑based access, and AI‑assisted SQL.</p>
+        <div class="featuregrid" style="margin-top:8px">
+          <div class="card">
+            <strong>Key Features</strong>
+            <ul>
+              <li>Dynamic Oracle connectivity & schema awareness</li>
+              <li>AI‑assisted SQL generation with guardrails</li>
+              <li>Predefined & ad‑hoc queries with parameter forms</li>
+              <li>One‑click CSV/Excel exports</li>
+              <li>User roles, audit trail, and saved runs</li>
+            </ul>
+          </div>
+          <div class="card">
+            <strong>Impact</strong>
+            <ul>
+              <li>Cuts report turnaround from hours to minutes</li>
+              <li>Reduces dependency on developers</li>
+              <li>Improves accuracy and repeatability</li>
+              <li>Accelerates decision‑making for business users</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="margin-top:10px">Sanitized overview. No proprietary code or company data.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="grid cols-2">
+      <div class="card reveal">
+        <h2>Experience</h2>
+        <p><strong>Senior Data Engineer — Emaratech (2014–Present)</strong><br> Oracle DW performance, Informatica ETL, BI dashboards, data quality & reconciliation.</p>
+        <p><strong>Senior Database Developer — Dell (2013–2014)</strong><br> Performance tuning, automation scripts, cost computation optimization.</p>
+        <p><strong>Senior Software Engineer — Zenith (2010–2013)</strong><br> Core banking backend, MIS reporting, integrations.</p>
+      </div>
+      <div class="card reveal delay1" id="skills">
+        <h2>Skills</h2>
+        <div class="skillcloud">
+          <span class="pill">Oracle</span><span class="pill">PL/SQL</span><span class="pill">Informatica</span>
+          <span class="pill">Python</span><span class="pill">Superset</span><span class="pill">Power BI</span>
+          <span class="pill">Data Modeling</span><span class="pill">Performance Tuning</span>
+          <span class="pill">Windsurf</span><span class="pill">AI Integration</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume">
+      <h2 class="reveal">Resume</h2>
+      <div class="card reveal delay1">
+        <p>You can download my latest resume here:</p>
+        <p><a class='btn' href='Sayed_Muhammed_Arif_Resume.docx' download>Download Resume (DOCX)</a></p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="reveal">Contact</h2>
+      <div class="card reveal delay1">
+        <p>Email: <a href="mailto:arifkoyilandi@gmail.com">arifkoyilandi@gmail.com</a> &nbsp;•&nbsp;
+           LinkedIn: <a href="https://www.linkedin.com/in/sayed-muhammed-arif" target="_blank" rel="noopener">sayed-muhammed-arif</a></p>
+      </div>
+    </section>
+
+    <footer class="foot">© 2025 Sayed Muhammed Arif — Portfolio</footer>
+  </div>
+</body>
+</html>
